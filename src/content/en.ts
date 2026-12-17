@@ -42,7 +42,7 @@ export const en: Content = {
     title: 'Senior Frontend Developer',
     tagline: 'Vue 3, Nuxt, TypeScript · Generative AI SaaS · Full stack with NestJS & PostgreSQL',
     profile:
-      "Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents; in parallel, I built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.",
+      'Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents; in parallel, I built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.',
     location: 'Milan, Italy',
   },
   about: {
