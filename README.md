@@ -18,7 +18,7 @@ The site is also a public code sample. My day-to-day work is in Vue; this reposi
 | Quality   | ESLint (`eslint-config-next`), Prettier, `tsc --noEmit`                     |
 | CI/CD     | GitHub Actions → GitHub Pages, on every push to `main`                      |
 
-No UI library, no client-side state, no analytics, no cookies.
+No UI library, no client-side state, no cookies. Optional cookieless analytics with GoatCounter.
 
 ## Project structure
 
@@ -46,7 +46,7 @@ site.config.mjs                 # SITE_URL and BASE_PATH: the only place to chan
 
 1. **Static export, no server.** A CV site has no per-request data, so every page is rendered at build time into plain HTML. It is fast, free to host on GitHub Pages and has nothing to patch. The trade-off: no middleware, so `/` picks the language with a tiny inline script plus `<noscript>` and link fallbacks.
 2. **i18n with a `[lang]` root segment and typed content, no i18n library.** Two languages and a few hundred strings do not need a runtime library. All copy lives in `src/content/{en,it}.ts`, checked against one `Content` interface, so a missing translation is a type error. Each page sets `<html lang>`, canonical and `hreflang` alternates, and the language switch links to the same page in the other language.
-3. **Server Components only.** The site ships no component JavaScript of its own: navigation, the language switch and downloads are plain links. Only the Next.js runtime is loaded, for client-side navigation and prefetching.
+3. **Server Components by default.** Navigation, the language switch and downloads are plain links. The only Client Component is the optional analytics loader, which also counts client-side navigations.
 4. **Content rules are tested.** `src/content/content.test.ts` turns the publishing rules into tests: no phone number, dates matching the CV, a single role at Contents, no confidentiality disclaimers on the Contents case study.
 5. **Accessibility is checked in CI.** axe runs on every page in light and dark mode, and a Playwright journey uses only roles and accessible names, so a missing label fails the build. The 404 and console-error check in the same journey guards the static export (see `scripts/flatten-segment-files.mjs`).
 
@@ -80,6 +80,14 @@ These are committed, because their sources are not all in this repository:
 | `node scripts/generate-images.mjs`   | `public/images/*`     | Responsive WebP/JPEG versions of `assets/profile-photo.jpg`                                                                                                                                    |
 | `npm run cv:pdf`                     | `public/cv/*.pdf`     | Prints the 4 CVs from my private CV source (`CV_SOURCE_HTML`, outside the repo) **without the phone number**, and fails if the number is still on the page. The source file is never modified. |
 | `node scripts/generate-og-image.mjs` | `public/og-image.png` | 1200×630 social preview; re-run after changing the domain                                                                                                                                      |
+
+## Analytics
+
+Cookieless, anonymous visit counts with [GoatCounter](https://www.goatcounter.com): no cookies and no personal data, so no consent banner. Page views (including client-side navigations) and CV downloads (`cv-frontend-en`, `cv-fullstack-it`, …) are counted.
+
+- Enable: set the repository variable `GOATCOUNTER_CODE` to your GoatCounter code (the `<code>` in `https://<code>.goatcounter.com`) and push.
+- Disable: delete the variable. Without a code, no script is loaded and the footer says "No cookies, no tracking".
+- E2E tests replace GoatCounter with a stub, so CI runs never add fake visits.
 
 ## Custom domain
 

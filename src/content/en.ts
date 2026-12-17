@@ -36,7 +36,9 @@ export const en: Content = {
     externalLink: 'opens in a new tab',
     notFoundTitle: 'Page not found',
     notFoundText: 'The page you are looking for does not exist.',
-    footer: 'Built with Next.js and TypeScript. No cookies, no tracking.',
+    footer: 'Built with Next.js and TypeScript.',
+    privacy: 'No cookies, no tracking.',
+    privacyWithAnalytics: 'No cookies: only anonymous visit counts, with GoatCounter.',
   },
   hero: {
     title: 'Senior Frontend Developer',
@@ -314,8 +316,6 @@ export const en: Content = {
             ],
           },
         ],
-        confidentiality:
-          'The platform handles personal data of the parties in mediation proceedings, so there are no screenshots or data here, and the repository is private.',
       },
     ],
   },

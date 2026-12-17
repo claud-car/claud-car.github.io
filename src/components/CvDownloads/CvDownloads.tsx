@@ -26,6 +26,7 @@ export function CvDownloads({ content }: { content: Content }) {
                     download
                     className={styles.button}
                     hrefLang={download.locale}
+                    data-goatcounter-click={`cv-${download.variant}-${download.locale}`}
                   >
                     <Icon name="download" />
                     <span>

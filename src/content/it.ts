@@ -36,7 +36,9 @@ export const it: Content = {
     externalLink: 'si apre in una nuova scheda',
     notFoundTitle: 'Pagina non trovata',
     notFoundText: 'La pagina che cerchi non esiste.',
-    footer: 'Realizzato con Next.js e TypeScript. Nessun cookie, nessun tracciamento.',
+    footer: 'Realizzato con Next.js e TypeScript.',
+    privacy: 'Nessun cookie, nessun tracciamento.',
+    privacyWithAnalytics: 'Nessun cookie: solo conteggi anonimi delle visite, con GoatCounter.',
   },
   hero: {
     title: 'Senior Frontend Developer',
@@ -318,8 +320,6 @@ export const it: Content = {
             ],
           },
         ],
-        confidentiality:
-          'Il gestionale tratta dati personali delle parti dei procedimenti di mediazione: per questo qui non ci sono schermate né dati, e il repository è privato.',
       },
     ],
   },

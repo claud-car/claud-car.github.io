@@ -1,6 +1,16 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
+// Tests never reach GoatCounter: when the build has a GOATCOUNTER_CODE, count.js is replaced by a
+// stub that records calls in window.__counts, so real statistics are never polluted by CI.
+const GOATCOUNTER_STUB = `window.__counts = []; window.goatcounter = { count: (vars) => window.__counts.push(vars) };`;
+
+test.beforeEach(async ({ page }) => {
+  await page.route('https://gc.zgo.at/**', (route) =>
+    route.fulfill({ contentType: 'application/javascript', body: GOATCOUNTER_STUB }),
+  );
+});
+
 const PAGES = [
   '/en/',
   '/it/',
@@ -111,4 +121,26 @@ test('no horizontal scrolling', async ({ page }) => {
     const overflows = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
     expect(overflows, path).toBe(false);
   }
+});
+
+test('analytics (only when GOATCOUNTER_CODE is set): page views and CV downloads are counted', async ({ page }) => {
+  await page.goto('/en/');
+  const hasAnalytics = (await page.locator('script[src="https://gc.zgo.at/count.js"]').count()) > 0;
+  test.skip(!hasAnalytics, 'Built without GOATCOUNTER_CODE: no analytics script, nothing to count.');
+
+  const counts = () => page.evaluate(() => (window as unknown as { __counts: unknown[] }).__counts);
+  await expect.poll(counts).toEqual([expect.objectContaining({ path: '/en/' })]);
+
+  // Client-side navigation is counted as a new page view.
+  await page.getByRole('link', { name: 'LegalTech case management for civil mediation' }).click();
+  await expect
+    .poll(counts)
+    .toContainEqual(expect.objectContaining({ path: '/en/case-studies/legaltech-case-management/' }));
+
+  // CV downloads are counted as events.
+  await page.goto('/it/');
+  const download = page.waitForEvent('download');
+  await page.getByRole('link', { name: /Scarica CV Full Stack, English/ }).click();
+  await download;
+  await expect.poll(counts).toContainEqual({ path: 'cv-fullstack-en', event: true });
 });

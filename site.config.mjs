@@ -11,3 +11,9 @@ export const SITE_URL = (process.env.SITE_URL ?? 'https://claud-car.github.io').
 
 /** Sub-path the site is served from ('' for a user site or a custom domain). */
 export const BASE_PATH = process.env.BASE_PATH ?? '';
+
+/**
+ * GoatCounter site code (https://<code>.goatcounter.com): cookieless, anonymous visit counts.
+ * Empty = no analytics at all, no script is loaded. In CI it comes from the GOATCOUNTER_CODE repo variable.
+ */
+export const GOATCOUNTER_CODE = process.env.GOATCOUNTER_CODE ?? '';

@@ -47,8 +47,6 @@ export interface CaseStudy {
   readonly stack: readonly string[];
   readonly highlights: readonly string[];
   readonly sections: readonly CaseStudySection[];
-  /** Optional note shown at the end of the case study. */
-  readonly confidentiality?: string;
 }
 
 export type CvVariant = 'frontend' | 'fullstack';
@@ -94,6 +92,8 @@ export interface Content {
     readonly notFoundTitle: string;
     readonly notFoundText: string;
     readonly footer: string;
+    readonly privacy: string;
+    readonly privacyWithAnalytics: string;
   };
   readonly hero: {
     readonly title: string;

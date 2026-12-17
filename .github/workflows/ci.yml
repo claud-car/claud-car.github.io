@@ -18,6 +18,8 @@ env:
   # when moving to a custom domain. Defaults: user site on GitHub Pages, no basePath.
   SITE_URL: ${{ vars.SITE_URL || 'https://claud-car.github.io' }}
   BASE_PATH: ${{ vars.BASE_PATH || '' }}
+  # GoatCounter site code; empty = no analytics. E2E tests stub GoatCounter, so CI never sends real visits.
+  GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE || '' }}
 
 jobs:
   ci:

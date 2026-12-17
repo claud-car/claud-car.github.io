@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 
 import { LOCALES, isLocale } from '@/content';
 import { SITE_URL } from '@/lib/urls';
+import { Analytics } from '@/components/Analytics/Analytics';
 import { fontVariables } from '@/styles/fonts';
 
 import '@/styles/globals.css';
@@ -31,7 +32,10 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
 
   return (
     <html lang={lang} className={fontVariables}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

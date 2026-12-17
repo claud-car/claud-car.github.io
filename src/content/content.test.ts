@@ -42,9 +42,11 @@ describe('content rules', () => {
     expect(study?.summary).toMatch(/Reconcilia ADR/);
   });
 
-  it.each(LOCALES)('%s: the Contents case study has no confidentiality note', (locale) => {
-    const study = getContent(locale).caseStudies.items.find((item) => item.slug === 'generative-ai-saas-frontend');
-    expect(study?.confidentiality).toBeUndefined();
+  it.each(LOCALES)('%s: case studies carry no confidentiality disclaimers', (locale) => {
+    const studies = JSON.stringify(getContent(locale).caseStudies);
+    expect(studies).not.toMatch(
+      /confidential|riservat|datore di lavoro|current employer|repository is private|repository è privato/i,
+    );
   });
 
   it('both languages have the same structure', () => {
