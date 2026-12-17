@@ -30,6 +30,7 @@ export const it: Content = {
     backToHome: 'Torna alla home',
     role: 'Ruolo',
     period: 'Periodo',
+    status: 'Stato',
     download: 'Scarica',
     pdf: 'PDF',
     photoAlt: 'Ritratto di Claudio Carchietti',
@@ -252,6 +253,7 @@ export const it: Content = {
         summary:
           "Un gestionale multi-tenant per Reconcilia ADR, organismo di mediazione civile, progettato e sviluppato dall'inizio alla fine come unico sviluppatore.",
         period: '07/2026 – oggi · part-time',
+        status: 'in fase di adozione; uso affiancato al software attuale previsto nel 2027',
         role: 'Unico sviluppatore: requisiti, architettura, sviluppo e deploy',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
         highlights: [
@@ -267,6 +269,19 @@ export const it: Content = {
             ],
           },
           {
+            heading: 'Problema e risultato',
+            paragraphs: [
+              {
+                lead: 'Il problema.',
+                text: 'Reconcilia ADR gestiva le pratiche con un software di terze parti e con strumenti fatti in casa. Le operazioni con valore legale (inviti via PEC, ricevute, verbali da far firmare a parti, avvocati e mediatore) richiedevano passaggi manuali tra programmi diversi.',
+              },
+              {
+                lead: 'Il risultato.',
+                text: 'Un gestionale unico, oggi in fase di adozione, che parte da ciò che serviva per primo alla segreteria: invio delle PEC con abbinamento automatico delle ricevute e verbali firmati digitalmente. Pratiche, anagrafiche, agenda degli incontri e incassi sono pronti come moduli da attivare passo per passo, fino a sostituire il software attuale.',
+              },
+            ],
+          },
+          {
             heading: 'Architettura',
             bullets: [
               {
@@ -279,7 +294,7 @@ export const it: Content = {
               },
               {
                 title: 'Multi-tenancy',
-                text: 'garantita con la Row Level Security di PostgreSQL.',
+                text: "separazione dei dati per organismo garantita dalla Row Level Security di PostgreSQL, oltre che dal codice. Il sistema serve oggi un organismo ed è progettato per servirne più d'uno senza modifiche allo schema.",
               },
               {
                 title: 'Decisioni documentate',
@@ -309,6 +324,16 @@ export const it: Content = {
             ],
           },
           {
+            heading: 'Una decisione difficile',
+            paragraphs: [
+              {
+                lead: "Abbinare le ricevute PEC quando il gestore cambia l'identificativo.",
+                text: "Ogni PEC inviata genera ricevute di accettazione e di consegna che hanno valore legale e vanno ricollegate alla comunicazione giusta. Il modo ovvio è confrontare il Message-ID del messaggio. Esaminando una PEC reale ho però scoperto che il gestore lo riscrive: quello originale sopravvive solo nell'intestazione X-Riferimento-Message-ID e nel file daticert.xml allegato alla ricevuta. L'abbinamento usa quindi questi due campi.",
+              },
+              'Una ricevuta non riconosciuta non viene scartata: finisce in una coda di "non abbinate" che la segreteria può controllare a mano. La casella è condivisa con il software attuale, quindi il sistema non può dare per scontato che ogni ricevuta sia sua.',
+            ],
+          },
+          {
             heading: 'Qualità e operations',
             bullets: [
               { title: 'Frontend', text: 'SPA Nuxt con componenti documentati in Storybook.' },
@@ -317,6 +342,34 @@ export const it: Content = {
                 title: 'Deploy',
                 text: 'Docker su VPS in UE, con backup cifrati.',
               },
+            ],
+          },
+          {
+            heading: 'Metodo di lavoro',
+            paragraphs: [
+              'Ho sviluppato il progetto con Claude Code e una pipeline di agenti specializzati: pianificazione, implementazione divisa per livello (core di dominio, backend, frontend), test, revisione rispetto agli standard del progetto, documentazione e chiusura con CI locale e changelog. Le regole che gli agenti devono rispettare stanno in ADR e standard scritti, non nei prompt. Ogni modifica passa dagli stessi controlli automatici, e ogni decisione e ogni rilascio restano sotto la mia revisione.',
+            ],
+          },
+          {
+            heading: 'Il sito pubblico',
+            paragraphs: [
+              "Prima del gestionale ho curato il sito pubblico dell'organismo, reconcilia.it, rimasto su IONOS MyWebsite per non aggiungere costi e lasciare alla segreteria un pannello che già conosce.",
+            ],
+            bullets: [
+              {
+                title: 'Audit e ottimizzazione SEO',
+                text: 'titoli e meta description su 14 pagine, un solo H1 per pagina, testi alternativi delle immagini.',
+              },
+              {
+                title: 'Dati strutturati',
+                text: "schema LegalService in JSON-LD, inserito via script perché l'editor della piattaforma corrompeva i blocchi ld+json.",
+              },
+              {
+                title: 'Pulizia del tracciamento',
+                text: 'eliminati un Google Tag Manager duplicato e due tag Universal Analytics obsoleti.',
+              },
+              { title: 'Google Search Console', text: 'proprietà attivata e intestata al cliente.' },
+              { title: 'Nuova grafica e revisione dei contenuti', text: 'online dal 27/10/2026.' },
             ],
           },
         ],

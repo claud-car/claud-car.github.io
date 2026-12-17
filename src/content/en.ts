@@ -30,6 +30,7 @@ export const en: Content = {
     backToHome: 'Back to home',
     role: 'Role',
     period: 'Period',
+    status: 'Status',
     download: 'Download',
     pdf: 'PDF',
     photoAlt: 'Portrait of Claudio Carchietti',
@@ -255,6 +256,7 @@ export const en: Content = {
         summary:
           'A multi-tenant management platform for Reconcilia ADR, a civil mediation body, designed and built end to end as the sole developer.',
         period: '07/2026 – Present · part-time',
+        status: 'being adopted; side-by-side use with the current software planned for 2027',
         role: 'Sole developer: requirements, architecture, development and deployment',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
         highlights: ['27 documented architecture decisions', '440+ test files', 'Row Level Security multi-tenancy'],
@@ -263,6 +265,19 @@ export const en: Content = {
             heading: 'Context',
             paragraphs: [
               'A case management platform for Reconcilia ADR, a civil mediation body, built as a freelancer alongside my role at Contents and now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
+            ],
+          },
+          {
+            heading: 'Problem and outcome',
+            paragraphs: [
+              {
+                lead: 'The problem.',
+                text: 'Reconcilia ADR managed its cases with third-party software and in-house tools. Legally binding steps (PEC certified-email invitations, delivery receipts, minutes to be signed by parties, lawyers and the mediator) required manual work across separate programs.',
+              },
+              {
+                lead: 'The outcome.',
+                text: 'A single case-management system, now being adopted, starting with what the office needed first: certified-email sending with automatic receipt matching, and digitally signed minutes. Cases, contacts, meeting calendar and payments are ready as modules to switch on step by step, until the current software is replaced.',
+              },
             ],
           },
           {
@@ -278,7 +293,7 @@ export const en: Content = {
               },
               {
                 title: 'Multi-tenancy',
-                text: 'enforced with PostgreSQL Row Level Security.',
+                text: 'per-organisation data isolation enforced by PostgreSQL Row Level Security as well as in code. It serves one mediation body today and is designed to serve several without schema changes.',
               },
               {
                 title: 'Decisions on record',
@@ -305,6 +320,16 @@ export const en: Content = {
             ],
           },
           {
+            heading: 'A hard decision',
+            paragraphs: [
+              {
+                lead: 'Matching PEC receipts when the provider rewrites the identifier.',
+                text: 'Every certified email produces acceptance and delivery receipts with legal value, which must be linked back to the right communication. The obvious approach is matching the Message-ID. Inspecting a real PEC, I found the provider rewrites it: the original survives only in the X-Riferimento-Message-ID header and in the daticert.xml attached to the receipt. Matching therefore uses those two fields.',
+              },
+              'Unrecognised receipts are never discarded: they go to an "unmatched" queue the office can review by hand. The mailbox is shared with the current software, so the system cannot assume every receipt is its own.',
+            ],
+          },
+          {
             heading: 'Quality and operations',
             bullets: [
               { title: 'Frontend', text: 'Nuxt SPA with components documented in Storybook.' },
@@ -313,6 +338,34 @@ export const en: Content = {
                 title: 'Deployment',
                 text: 'Docker on an EU-hosted VPS, with encrypted backups.',
               },
+            ],
+          },
+          {
+            heading: 'How it was built',
+            paragraphs: [
+              "I developed the project with Claude Code and a pipeline of specialised agents: planning, layer-specific implementation (domain core, backend, frontend), testing, review against the project's standards, documentation, and wrap-up with local CI and changelog. The rules the agents must follow live in written ADRs and standards, not in prompts. Every change goes through the same automated checks, and every decision and release stays under my review.",
+            ],
+          },
+          {
+            heading: 'The public website',
+            paragraphs: [
+              'Before the case-management system I worked on the organisation’s public website, reconcilia.it, kept on IONOS MyWebsite to avoid extra costs and keep a panel the staff already knew.',
+            ],
+            bullets: [
+              {
+                title: 'SEO audit and optimisation',
+                text: 'titles and meta descriptions on 14 pages, a single H1 per page, image alt text.',
+              },
+              {
+                title: 'Structured data',
+                text: 'LegalService schema in JSON-LD, injected via script because the platform editor broke ld+json blocks.',
+              },
+              {
+                title: 'Tracking clean-up',
+                text: 'removed a duplicate Google Tag Manager and two obsolete Universal Analytics tags.',
+              },
+              { title: 'Google Search Console', text: 'property set up and registered to the client.' },
+              { title: 'New design and content review', text: 'live since 27/10/2026.' },
             ],
           },
         ],

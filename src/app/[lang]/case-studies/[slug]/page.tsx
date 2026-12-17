@@ -68,6 +68,12 @@ export default async function CaseStudyPage({ params }: PageProps<'/[lang]/case-
                 <dt>{ui.period}</dt>
                 <dd>{study.period}</dd>
               </div>
+              {study.status ? (
+                <div className={styles.factsWide}>
+                  <dt>{ui.status}</dt>
+                  <dd>{study.status}</dd>
+                </div>
+              ) : null}
               <div className={styles.factsStack}>
                 <dt>{ui.stack}</dt>
                 <dd>
@@ -81,9 +87,15 @@ export default async function CaseStudyPage({ params }: PageProps<'/[lang]/case-
             {study.sections.map((section) => (
               <section key={section.heading} className={styles.section}>
                 <h2 className={styles.sectionTitle}>{section.heading}</h2>
-                {section.paragraphs?.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
+                {section.paragraphs?.map((paragraph) =>
+                  typeof paragraph === 'string' ? (
+                    <p key={paragraph}>{paragraph}</p>
+                  ) : (
+                    <p key={paragraph.lead}>
+                      <strong>{paragraph.lead}</strong> {paragraph.text}
+                    </p>
+                  ),
+                )}
                 {section.bullets ? <BulletList items={section.bullets} /> : null}
               </section>
             ))}

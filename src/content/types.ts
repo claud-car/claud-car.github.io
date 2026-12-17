@@ -32,9 +32,12 @@ export interface SkillGroup {
 export const CASE_STUDY_SLUGS = ['generative-ai-saas-frontend', 'legaltech-case-management'] as const;
 export type CaseStudySlug = (typeof CASE_STUDY_SLUGS)[number];
 
+/** A paragraph, optionally opened by a bold lead-in such as "**The problem.** …". */
+export type Paragraph = string | { readonly lead: string; readonly text: string };
+
 export interface CaseStudySection {
   readonly heading: string;
-  readonly paragraphs?: readonly string[];
+  readonly paragraphs?: readonly Paragraph[];
   readonly bullets?: readonly Bullet[];
 }
 
@@ -43,6 +46,8 @@ export interface CaseStudy {
   readonly title: string;
   readonly summary: string;
   readonly period: string;
+  /** Where the project stands today, e.g. "being adopted". */
+  readonly status?: string;
   readonly role: string;
   readonly stack: readonly string[];
   readonly highlights: readonly string[];
@@ -85,6 +90,7 @@ export interface Content {
     readonly backToHome: string;
     readonly role: string;
     readonly period: string;
+    readonly status: string;
     readonly download: string;
     readonly pdf: string;
     readonly photoAlt: string;
