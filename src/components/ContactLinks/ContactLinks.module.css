@@ -1,0 +1,40 @@
+.buttons,
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.list {
+  flex-direction: column;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+.buttons .link {
+  padding: var(--space-2) var(--space-4);
+  border: 1.5px solid var(--color-accent);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.buttons li:first-child .link {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.buttons .link:hover {
+  background: var(--color-accent-strong);
+  border-color: var(--color-accent-strong);
+  color: var(--color-on-accent);
+}
+
+.list .link {
+  word-break: break-word;
+}

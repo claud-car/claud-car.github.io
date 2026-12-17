@@ -1,0 +1,14 @@
+.list {
+  padding-left: 1.1rem;
+  list-style-type: disc;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.list li::marker {
+  color: var(--color-accent);
+}
+
+.list strong {
+  font-weight: 600;
+}

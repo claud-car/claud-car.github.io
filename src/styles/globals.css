@@ -1,0 +1,150 @@
+/* Design tokens. Same identity as the CV: blue #245DE4, profile box #D3DEF9,
+   IBM Plex Mono for headings, Figtree for text. */
+:root {
+  color-scheme: light dark;
+
+  --color-bg: #ffffff;
+  --color-surface: #f4f6fb;
+  --color-text: #0b0d12;
+  --color-muted: #464c59;
+  --color-accent: #245de4;
+  --color-accent-strong: #1b4bbf;
+  --color-on-accent: #ffffff;
+  --color-box: #d3def9;
+  --color-on-box: #0b0d12;
+  --color-border: #dde2ec;
+  --color-focus: #245de4;
+
+  --font-text: var(--font-figtree), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: var(--font-plex-mono), ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --content-width: 68rem;
+  --text-width: 44rem;
+  --header-height: 3.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0c1018;
+    --color-surface: #141a26;
+    --color-text: #eef1f7;
+    --color-muted: #b3bbca;
+    --color-accent: #8eafff;
+    --color-accent-strong: #b3caff;
+    --color-on-accent: #0c1018;
+    --color-box: #1a2746;
+    --color-on-box: #eef1f7;
+    --color-border: #283247;
+    --color-focus: #8eafff;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-height) + var(--space-4));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  color: var(--color-accent-strong);
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+ul[role='list'] {
+  list-style: none;
+  padding: 0;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-width);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+@media (min-width: 48rem) {
+  .container {
+    padding-inline: var(--space-6);
+  }
+}

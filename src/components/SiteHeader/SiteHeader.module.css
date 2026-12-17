@@ -1,0 +1,112 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-4);
+  top: -10rem;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  border-radius: var(--radius-s);
+  z-index: 20;
+}
+
+.skip:focus {
+  top: var(--space-2);
+  color: var(--color-on-accent);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'brand lang'
+    'nav nav';
+  align-items: center;
+  column-gap: var(--space-4);
+  min-height: var(--header-height);
+}
+
+.brand {
+  grid-area: brand;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-text);
+  text-decoration: none;
+  padding-block: var(--space-3);
+}
+
+.brand:hover {
+  color: var(--color-accent);
+}
+
+.nav {
+  grid-area: nav;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-inline: calc(-1 * var(--space-2));
+}
+
+.links {
+  display: flex;
+  gap: var(--space-1);
+  padding-bottom: var(--space-2);
+}
+
+.links a {
+  display: inline-block;
+  white-space: nowrap;
+  padding: var(--space-2);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: var(--color-accent);
+}
+
+.lang {
+  grid-area: lang;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-decoration: none;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-s);
+  color: var(--color-text);
+}
+
+.lang:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+@media (min-width: 60rem) {
+  .inner {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: 'brand nav lang';
+  }
+
+  .nav {
+    justify-self: end;
+    margin-inline: 0;
+  }
+
+  .links {
+    padding-bottom: 0;
+  }
+}

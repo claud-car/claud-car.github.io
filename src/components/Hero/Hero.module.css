@@ -1,0 +1,95 @@
+.hero {
+  padding-block: var(--space-7) var(--space-7);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    'photo text'
+    'profile profile'
+    'links links';
+  column-gap: var(--space-5);
+  row-gap: var(--space-5);
+  align-items: center;
+}
+
+.photo {
+  grid-area: photo;
+}
+
+.photo img {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.text {
+  grid-area: text;
+  min-width: 0;
+}
+
+.name {
+  font-size: clamp(1.75rem, 1rem + 4vw, 3.25rem);
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.title {
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: clamp(1.1rem, 0.95rem + 0.8vw, 1.5rem);
+  margin-top: var(--space-1);
+}
+
+.tagline {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+  margin-top: var(--space-2);
+}
+
+.location {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.profile {
+  grid-area: profile;
+  max-width: var(--text-width);
+  background: var(--color-box);
+  color: var(--color-on-box);
+  border-radius: var(--radius-m);
+  padding: var(--space-4) var(--space-5);
+  font-size: 1.0625rem;
+}
+
+.links {
+  grid-area: links;
+}
+
+@media (max-width: 30rem) {
+  .inner {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'photo'
+      'text'
+      'profile'
+      'links';
+  }
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    padding-block: var(--space-8);
+  }
+
+  .photo img {
+    width: 176px;
+    height: 176px;
+  }
+
+  .inner {
+    column-gap: var(--space-6);
+  }
+}

@@ -1,0 +1,21 @@
+.main {
+  padding-block: var(--space-8);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.code {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.title {
+  font-size: 1.75rem;
+}
+
+.it {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+}

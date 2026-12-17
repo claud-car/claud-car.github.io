@@ -1,0 +1,14 @@
+.main:focus {
+  outline: none;
+}
+
+.prose {
+  max-width: var(--text-width);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.prose p:first-child {
+  font-size: 1.1875rem;
+  font-weight: 500;
+}

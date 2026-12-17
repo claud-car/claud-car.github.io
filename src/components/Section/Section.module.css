@@ -1,0 +1,28 @@
+.section {
+  padding-block: var(--space-7);
+  border-top: 1px solid var(--color-border);
+}
+
+.title {
+  color: var(--color-accent);
+  font-size: clamp(1.4rem, 1.1rem + 1.2vw, 1.85rem);
+  margin-bottom: var(--space-5);
+}
+
+.prefix {
+  letter-spacing: -0.12em;
+  margin-right: 0.15em;
+}
+
+.intro {
+  max-width: var(--text-width);
+  color: var(--color-muted);
+  margin-top: calc(-1 * var(--space-3));
+  margin-bottom: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .section {
+    padding-block: var(--space-8);
+  }
+}
