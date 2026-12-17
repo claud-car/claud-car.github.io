@@ -12,6 +12,10 @@ describe('content rules', () => {
     expect(json).not.toMatch(/\+\d{2}/);
   });
 
+  it.each(LOCALES)('%s: the profile does not tell a junior-to-senior story', (locale) => {
+    expect(getContent(locale).hero.profile).not.toMatch(/junior/i);
+  });
+
   it.each(all)('%s: Gecko is never described as a company Claudio founded', (_, json) => {
     expect(json).not.toMatch(/co-?founder|founding|software house/i);
   });
