@@ -1,6 +1,10 @@
+import Link from 'next/link';
+
 import type { Content, Experience } from '@/content';
+import { caseStudyPath } from '@/lib/urls';
 
 import { BulletList } from '../BulletList/BulletList';
+import { Icon } from '../Icon/Icon';
 import { TagList } from '../TagList/TagList';
 import styles from './ExperienceList.module.css';
 
@@ -34,6 +38,13 @@ export function ExperienceList({ content }: { content: Content }) {
               <div className={styles.stack}>
                 <TagList items={item.stack} label={`${content.ui.stack}: ${item.company}`} />
               </div>
+            ) : null}
+            {item.caseStudy ? (
+              <Link href={caseStudyPath(content.locale, item.caseStudy)} className={styles.caseStudy}>
+                {content.ui.readCaseStudy}
+                <span className="visually-hidden">: {item.company}</span>
+                <Icon name="arrow" size={18} />
+              </Link>
             ) : null}
           </article>
         </li>

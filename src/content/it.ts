@@ -62,6 +62,7 @@ export const it: Content = {
       {
         role: 'Frontend Developer',
         company: 'Contents',
+        caseStudy: 'generative-ai-saas-frontend',
         period: '11/2022 – oggi',
         start: '2022-11',
         description:
@@ -97,6 +98,7 @@ export const it: Content = {
       {
         role: 'Full Stack Developer',
         company: 'Reconcilia ADR (freelance)',
+        caseStudy: 'legaltech-case-management',
         period: '07/2026 – oggi',
         start: '2026-07',
         note: 'part-time',
@@ -241,14 +243,12 @@ export const it: Content = {
             ],
           },
         ],
-        confidentiality:
-          'Contents è il mio datore di lavoro attuale: nomi dei clienti, schermate del prodotto e numeri interni sono riservati e qui non compaiono.',
       },
       {
         slug: 'legaltech-case-management',
         title: 'Gestionale LegalTech per la mediazione civile',
         summary:
-          "Un gestionale multi-tenant per un organismo di mediazione civile, progettato e sviluppato dall'inizio alla fine come unico sviluppatore.",
+          "Un gestionale multi-tenant per Reconcilia ADR, organismo di mediazione civile, progettato e sviluppato dall'inizio alla fine come unico sviluppatore.",
         period: '07/2026 – oggi · part-time',
         role: 'Unico sviluppatore: requisiti, architettura, sviluppo e deploy',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
@@ -261,7 +261,7 @@ export const it: Content = {
           {
             heading: 'Contesto',
             paragraphs: [
-              'Un gestionale web per un organismo di mediazione civile, sviluppato da freelance in parallelo al lavoro in Contents. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.',
+              "Un gestionale web per Reconcilia ADR, organismo di mediazione civile, sviluppato da freelance in parallelo al lavoro in Contents e oggi in adozione presso l'organismo. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.",
             ],
           },
           {

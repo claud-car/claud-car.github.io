@@ -87,9 +87,11 @@ export default async function CaseStudyPage({ params }: PageProps<'/[lang]/case-
                 {section.bullets ? <BulletList items={section.bullets} /> : null}
               </section>
             ))}
-            <aside className={styles.note}>
-              <p>{study.confidentiality}</p>
-            </aside>
+            {study.confidentiality ? (
+              <aside className={styles.note}>
+                <p>{study.confidentiality}</p>
+              </aside>
+            ) : null}
           </div>
         </article>
       </main>

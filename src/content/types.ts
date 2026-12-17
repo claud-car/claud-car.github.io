@@ -20,6 +20,8 @@ export interface Experience {
   readonly description?: string;
   readonly stack?: readonly string[];
   readonly bullets: readonly Bullet[];
+  /** Case study about this role, linked from the experience entry. */
+  readonly caseStudy?: CaseStudySlug;
 }
 
 export interface SkillGroup {
@@ -45,7 +47,8 @@ export interface CaseStudy {
   readonly stack: readonly string[];
   readonly highlights: readonly string[];
   readonly sections: readonly CaseStudySection[];
-  readonly confidentiality: string;
+  /** Optional note shown at the end of the case study. */
+  readonly confidentiality?: string;
 }
 
 export type CvVariant = 'frontend' | 'fullstack';

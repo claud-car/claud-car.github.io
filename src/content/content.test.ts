@@ -33,9 +33,14 @@ describe('content rules', () => {
     ]);
   });
 
-  it.each(LOCALES)('%s: the LegalTech case study does not name the client', (locale) => {
+  it.each(LOCALES)('%s: the LegalTech case study names Reconcilia ADR (approved by Claudio)', (locale) => {
     const study = getContent(locale).caseStudies.items.find((item) => item.slug === 'legaltech-case-management');
-    expect(JSON.stringify(study)).not.toMatch(/reconcilia/i);
+    expect(study?.summary).toMatch(/Reconcilia ADR/);
+  });
+
+  it.each(LOCALES)('%s: the Contents case study has no confidentiality note', (locale) => {
+    const study = getContent(locale).caseStudies.items.find((item) => item.slug === 'generative-ai-saas-frontend');
+    expect(study?.confidentiality).toBeUndefined();
   });
 
   it('both languages have the same structure', () => {

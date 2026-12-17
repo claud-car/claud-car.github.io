@@ -62,6 +62,7 @@ export const en: Content = {
       {
         role: 'Frontend Developer',
         company: 'Contents',
+        caseStudy: 'generative-ai-saas-frontend',
         period: '11/2022 – Present',
         start: '2022-11',
         description:
@@ -97,6 +98,7 @@ export const en: Content = {
       {
         role: 'Full Stack Developer',
         company: 'Reconcilia ADR (freelance)',
+        caseStudy: 'legaltech-case-management',
         period: '07/2026 – Present',
         start: '2026-07',
         note: 'part-time',
@@ -244,14 +246,12 @@ export const en: Content = {
             ],
           },
         ],
-        confidentiality:
-          'Contents is my current employer: client names, screenshots of the product and internal figures are confidential and are not shown here.',
       },
       {
         slug: 'legaltech-case-management',
         title: 'LegalTech case management for civil mediation',
         summary:
-          'A multi-tenant management platform for a civil mediation body, designed and built end to end as the sole developer.',
+          'A multi-tenant management platform for Reconcilia ADR, a civil mediation body, designed and built end to end as the sole developer.',
         period: '07/2026 – Present · part-time',
         role: 'Sole developer: requirements, architecture, development and deployment',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
@@ -260,7 +260,7 @@ export const en: Content = {
           {
             heading: 'Context',
             paragraphs: [
-              'A case management platform for a civil mediation body, built as a freelancer alongside my role at Contents. I took care of requirements analysis, architecture, development and deployment on my own.',
+              'A case management platform for Reconcilia ADR, a civil mediation body, built as a freelancer alongside my role at Contents and now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
             ],
           },
           {
