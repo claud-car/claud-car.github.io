@@ -37,8 +37,6 @@ export const en: Content = {
     notFoundTitle: 'Page not found',
     notFoundText: 'The page you are looking for does not exist.',
     footer: 'Built with Next.js and TypeScript.',
-    privacy: 'No cookies, no tracking.',
-    privacyWithAnalytics: 'No cookies: only anonymous visit counts, with GoatCounter.',
   },
   hero: {
     title: 'Senior Frontend Developer',

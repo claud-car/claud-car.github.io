@@ -95,8 +95,6 @@ export interface Content {
     readonly notFoundTitle: string;
     readonly notFoundText: string;
     readonly footer: string;
-    readonly privacy: string;
-    readonly privacyWithAnalytics: string;
   };
   readonly hero: {
     readonly title: string;

@@ -86,7 +86,7 @@ These are committed, because their sources are not all in this repository:
 Cookieless, anonymous visit counts with [GoatCounter](https://www.goatcounter.com): no cookies and no personal data, so no consent banner. Page views (including client-side navigations) and CV downloads (`cv-frontend-en`, `cv-fullstack-it`, …) are counted.
 
 - Enable: set the repository variable `GOATCOUNTER_CODE` to your GoatCounter code (the `<code>` in `https://<code>.goatcounter.com`) and push.
-- Disable: delete the variable. Without a code, no script is loaded and the footer says "No cookies, no tracking".
+- Disable: delete the variable. Without a code, no script is loaded.
 - E2E tests replace GoatCounter with a stub, so CI runs never add fake visits.
 
 ## Custom domain

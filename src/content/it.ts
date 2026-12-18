@@ -37,8 +37,6 @@ export const it: Content = {
     notFoundTitle: 'Pagina non trovata',
     notFoundText: 'La pagina che cerchi non esiste.',
     footer: 'Realizzato con Next.js e TypeScript.',
-    privacy: 'Nessun cookie, nessun tracciamento.',
-    privacyWithAnalytics: 'Nessun cookie: solo conteggi anonimi delle visite, con GoatCounter.',
   },
   hero: {
     title: 'Senior Frontend Developer',
