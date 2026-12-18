@@ -100,7 +100,7 @@ export const it: Content = {
       },
       {
         role: 'Full Stack Developer',
-        company: 'Reconcilia ADR (freelance)',
+        company: 'Reconcilia ADR (collaborazione)',
         caseStudy: 'legaltech-case-management',
         period: '07/2026 – oggi',
         start: '2026-07',
@@ -124,7 +124,7 @@ export const it: Content = {
       },
       {
         role: 'Full Stack Web Developer',
-        company: 'Gecko Developers (freelance)',
+        company: 'Gecko Developers',
         period: '05/2022 – 10/2022',
         start: '2022-05',
         end: '2022-10',
@@ -265,7 +265,7 @@ export const it: Content = {
           {
             heading: 'Contesto',
             paragraphs: [
-              "Un gestionale web per Reconcilia ADR, organismo di mediazione civile, sviluppato da freelance in parallelo al lavoro in Contents e oggi in adozione presso l'organismo. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.",
+              "Un gestionale web per Reconcilia ADR, organismo di mediazione civile, sviluppato in parallelo al lavoro in Contents e oggi in adozione presso l'organismo. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.",
             ],
           },
           {

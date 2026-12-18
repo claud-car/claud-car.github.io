@@ -100,7 +100,7 @@ export const en: Content = {
       },
       {
         role: 'Full Stack Developer',
-        company: 'Reconcilia ADR (freelance)',
+        company: 'Reconcilia ADR (contract)',
         caseStudy: 'legaltech-case-management',
         period: '07/2026 – Present',
         start: '2026-07',
@@ -124,7 +124,7 @@ export const en: Content = {
       },
       {
         role: 'Full Stack Web Developer',
-        company: 'Gecko Developers (freelance)',
+        company: 'Gecko Developers',
         period: '05/2022 – 10/2022',
         start: '2022-05',
         end: '2022-10',
@@ -264,7 +264,7 @@ export const en: Content = {
           {
             heading: 'Context',
             paragraphs: [
-              'A case management platform for Reconcilia ADR, a civil mediation body, built as a freelancer alongside my role at Contents and now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
+              'A case management platform for Reconcilia ADR, a civil mediation body, built alongside my role at Contents and now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
             ],
           },
           {

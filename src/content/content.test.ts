@@ -27,14 +27,21 @@ describe('content rules', () => {
     expect(JSON.stringify(contents[0])).not.toMatch(/promot|promozion/i);
   });
 
-  it.each(LOCALES)('%s: experience dates match the CV', (locale) => {
+  it.each([
+    ['en', 'Reconcilia ADR (contract)'],
+    ['it', 'Reconcilia ADR (collaborazione)'],
+  ] as const)('%s: companies and dates match the CV', (locale, reconcilia) => {
     const periods = getContent(locale).experience.items.map((item) => [item.company, item.start, item.end ?? null]);
     expect(periods).toEqual([
       ['Contents', '2022-11', null],
-      ['Reconcilia ADR (freelance)', '2026-07', null],
-      ['Gecko Developers (freelance)', '2022-05', '2022-10'],
+      [reconcilia, '2026-07', null],
+      ['Gecko Developers', '2022-05', '2022-10'],
       ['Nicemilk', '2021-09', '2022-04'],
     ]);
+  });
+
+  it.each(LOCALES)('%s: no experience is labelled "(freelance)"', (locale) => {
+    getContent(locale).experience.items.forEach((item) => expect(item.company).not.toMatch(/freelance/i));
   });
 
   it.each(LOCALES)('%s: the LegalTech case study names Reconcilia ADR (approved by Claudio)', (locale) => {
