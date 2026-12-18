@@ -46,8 +46,6 @@ export interface CaseStudy {
   readonly title: string;
   readonly summary: string;
   readonly period: string;
-  /** Where the project stands today, e.g. "being adopted". */
-  readonly status?: string;
   readonly role: string;
   readonly stack: readonly string[];
   readonly highlights: readonly string[];
@@ -90,7 +88,6 @@ export interface Content {
     readonly backToHome: string;
     readonly role: string;
     readonly period: string;
-    readonly status: string;
     readonly download: string;
     readonly pdf: string;
     readonly photoAlt: string;

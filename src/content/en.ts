@@ -30,7 +30,6 @@ export const en: Content = {
     backToHome: 'Back to home',
     role: 'Role',
     period: 'Period',
-    status: 'Status',
     download: 'Download',
     pdf: 'PDF',
     photoAlt: 'Portrait of Claudio Carchietti',
@@ -45,7 +44,7 @@ export const en: Content = {
     title: 'Senior Frontend Developer',
     tagline: 'Vue 3, Nuxt, TypeScript · Generative AI SaaS · Full stack with NestJS & PostgreSQL',
     profile:
-      'Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents; I also built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.',
+      'Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents. I also built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.',
     location: 'Milan, Italy',
   },
   about: {
@@ -255,7 +254,6 @@ export const en: Content = {
         summary:
           'A multi-tenant management platform for Reconcilia ADR, a civil mediation body, designed and built end to end as the sole developer.',
         period: '07/2026 – Present',
-        status: 'being adopted; side-by-side use with the current software planned for 2027',
         role: 'Sole developer: requirements, architecture, development and deployment',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
         highlights: ['27 documented architecture decisions', '440+ test files', 'Row Level Security multi-tenancy'],

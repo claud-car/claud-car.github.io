@@ -56,8 +56,7 @@
     grid-template-columns: 1fr 1fr;
   }
 
-  .factsStack,
-  .factsWide {
+  .factsStack {
     grid-column: 1 / -1;
   }
 }

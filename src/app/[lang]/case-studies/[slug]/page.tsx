@@ -68,12 +68,6 @@ export default async function CaseStudyPage({ params }: PageProps<'/[lang]/case-
                 <dt>{ui.period}</dt>
                 <dd>{study.period}</dd>
               </div>
-              {study.status ? (
-                <div className={styles.factsWide}>
-                  <dt>{ui.status}</dt>
-                  <dd>{study.status}</dd>
-                </div>
-              ) : null}
               <div className={styles.factsStack}>
                 <dt>{ui.stack}</dt>
                 <dd>
