@@ -198,11 +198,7 @@ export const en: Content = {
               },
               {
                 title: 'Data layer',
-                text: 'I led the multi-organisation, multi-workspace refactor using TanStack Vue Query v5; server state lives in TanStack Query, client state in Pinia.',
-              },
-              {
-                title: 'Performance',
-                text: "cut the main app's initial JavaScript by 37% (gzip) and the main chunk by 28% by splitting the Vite bundle and moving the editor out of first load.",
+                text: 'top contributor to the TanStack Vue Query data layer; I led the multi-organisation, multi-workspace refactor. Server state lives in TanStack Query, client state in Pinia.',
               },
               {
                 title: 'Real time',
@@ -211,15 +207,25 @@ export const en: Content = {
             ],
           },
           {
+            heading: 'A lighter first load',
+            paragraphs: [
+              {
+                lead: 'Cutting the initial JavaScript without deleting code.',
+                text: "The rich-text editor (Tiptap) was part of the main app's first load. I split the Vite bundle and moved the editor out of the initial load: the initial JavaScript dropped by 37% (gzip) and the main chunk by 28%. The total amount of JavaScript stays the same; what changes is what the browser has to download before the app is usable.",
+              },
+              'Not every split helps: moving the charts into their own chunk changed nothing, because the charting library was already loaded on demand. Measuring each change on a production build is what tells the two cases apart.',
+            ],
+          },
+          {
             heading: 'Design system and localisation',
             bullets: [
               {
                 title: 'Design system',
-                text: 'token-based theming with light mode, migration to Design System 2.0 and a redesigned DataGrid; Figma designs turned into reusable components documented in Storybook 9.',
+                text: 'top contributor to the design system and its DataGrid: token-based theming with light mode, migration to Design System 2.0 and a redesigned DataGrid; Figma designs turned into reusable components documented in Storybook 9.',
               },
               {
                 title: 'Seven languages',
-                text: 'the UI ships in 7 languages, including right-to-left Arabic.',
+                text: 'the UI ships in 7 languages, including right-to-left Arabic; I built right-to-left support into the base components: buttons, chips, tabs, text fields and icons.',
               },
             ],
           },

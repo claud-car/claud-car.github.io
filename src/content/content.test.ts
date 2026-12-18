@@ -44,6 +44,11 @@ describe('content rules', () => {
     expect(json).not.toMatch(/in parallel|alongside my role|in parallelo|part-time/i);
   });
 
+  it.each(all)('%s: no internal Contents figures beyond the CV', (_, json) => {
+    // Only the CV's performance figures (37%, 28%) may appear; design-system shares and support stats stay out.
+    expect(json).not.toMatch(/contents-wow-ui|\b(39|47|69|26|45)%|\b53\b|CSUP/);
+  });
+
   it.each(LOCALES)('%s: no experience is labelled "(freelance)"', (locale) => {
     getContent(locale).experience.items.forEach((item) => expect(item.company).not.toMatch(/freelance/i));
   });

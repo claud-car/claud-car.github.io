@@ -195,11 +195,7 @@ export const it: Content = {
               },
               {
                 title: 'Data layer',
-                text: 'ho condotto il refactor multi-organizzazione e multi-workspace con TanStack Vue Query v5; lo stato server è in TanStack Query, quello client in Pinia.',
-              },
-              {
-                title: 'Prestazioni',
-                text: "JavaScript iniziale dell'app principale ridotto del 37% (gzip) e chunk principale del 28%, suddividendo il bundle Vite e spostando l'editor fuori dal primo caricamento.",
+                text: 'primo contributore del data layer con TanStack Vue Query; ho condotto il refactor multi-organizzazione e multi-workspace. Lo stato server è in TanStack Query, quello client in Pinia.',
               },
               {
                 title: 'Tempo reale',
@@ -208,15 +204,25 @@ export const it: Content = {
             ],
           },
           {
+            heading: 'Un primo caricamento più leggero',
+            paragraphs: [
+              {
+                lead: 'Ridurre il JavaScript iniziale senza eliminare codice.',
+                text: "L'editor di testo (Tiptap) faceva parte del primo caricamento dell'app principale. Ho suddiviso il bundle Vite e spostato l'editor fuori dal caricamento iniziale: il JavaScript iniziale è sceso del 37% (gzip) e il chunk principale del 28%. Il JavaScript totale resta lo stesso; cambia quello che il browser deve scaricare prima che l'app sia utilizzabile.",
+              },
+              'Non ogni suddivisione serve: spostare i grafici in un chunk separato non cambiava nulla, perché la libreria dei grafici era già caricata su richiesta. Misurare ogni modifica su una build di produzione è ciò che distingue i due casi.',
+            ],
+          },
+          {
             heading: 'Design system e lingue',
             bullets: [
               {
                 title: 'Design system',
-                text: 'theming a token con light mode, migrazione al Design System 2.0 e DataGrid riprogettato; i design Figma diventano componenti riutilizzabili documentati in Storybook 9.',
+                text: 'primo contributore del design system e del suo DataGrid: theming a token con light mode, migrazione al Design System 2.0 e DataGrid riprogettato; i design Figma diventano componenti riutilizzabili documentati in Storybook 9.',
               },
               {
                 title: 'Sette lingue',
-                text: "l'interfaccia è in 7 lingue, arabo RTL compreso.",
+                text: "l'interfaccia è in 7 lingue, arabo RTL compreso; ho portato il supporto da destra a sinistra nei componenti base: bottoni, chip, tab, campi di testo e icone.",
               },
             ],
           },
