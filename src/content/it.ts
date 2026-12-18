@@ -52,8 +52,8 @@ export const it: Content = {
     paragraphs: [
       'Sviluppatore frontend focalizzato su Vue 3 e TypeScript, con la passione per i prodotti veloci, affidabili e piacevoli da usare.',
       "In Contents.com sono il riferimento frontend di una piattaforma SaaS B2B/Enterprise che genera e orchestra contenuti con l'AI generativa. Lavoro su tutto il frontend: l'architettura in un monorepo Nx con 16 domini, lo stato server con TanStack Query e Pinia, gli aggiornamenti in tempo reale via WebSocket, editor avanzati basati su Tiptap e CodeMirror e funzionalità AI come una chat con agente in streaming e un tool builder. Guido anche il nostro design system, trasformando i design Figma in componenti riutilizzabili documentati in Storybook. Il prodotto è disponibile in sette lingue, arabo da destra a sinistra compreso.",
-      'Tengo alla qualità che si può verificare. Lavoro in test-driven development con Vitest, MSW e Playwright, contribuisco a definire gli standard di sviluppo del team e partecipo attivamente a code review e mentoring.',
-      "Fuori dal lavoro costruisco prodotti full stack dall'inizio alla fine con Nuxt, NestJS e PostgreSQL, dai requisiti e dall'architettura fino al deploy.",
+      'Tengo alla qualità che si può verificare. Lavoro in test-driven development con Vitest, MSW, Cypress e Playwright, contribuisco a definire gli standard di sviluppo del team e partecipo attivamente a code review e mentoring.',
+      "Costruisco anche prodotti full stack dall'inizio alla fine con Nuxt, NestJS e PostgreSQL, dai requisiti e dall'architettura fino al deploy.",
       "Negli ultimi tempi sto approfondendo lo sviluppo assistito dall'AI, con flussi di lavoro in cui agenti specializzati aiutano a pianificare, scrivere e rivedere il codice senza abbassare l'asticella.",
       'Mi guida la curiosità: mi piace capire come funzionano le cose, imparare di continuo e condividere quello che imparo con il team.',
     ],
@@ -73,11 +73,15 @@ export const it: Content = {
         bullets: [
           {
             title: 'Rinnovamento della piattaforma',
-            text: "dalla manutenzione della versione in Vue 2 al rinnovamento completo, nel team fin dall'inizio: nuovo monorepo Nx, design system, architettura multi-organizzazione.",
+            text: 'dopo la manutenzione della versione in Vue 2, nel team dedicato al rinnovamento completo fin dal suo avvio: nuovo monorepo Nx, design system, architettura multi-organizzazione.',
           },
           {
             title: 'Architettura e data layer',
             text: 'monorepo Nx con 16 domini e confini di dipendenza espliciti; ho condotto il refactor multi-organizzazione e multi-workspace con TanStack Vue Query v5.',
+          },
+          {
+            title: 'Prestazioni',
+            text: "JavaScript iniziale dell'app principale ridotto del 37% (gzip) e chunk principale del 28%, suddividendo il bundle Vite e spostando l'editor fuori dal primo caricamento.",
           },
           {
             title: 'Funzionalità AI e real-time',
@@ -89,7 +93,7 @@ export const it: Content = {
           },
           {
             title: 'Qualità',
-            text: 'test con Vitest, MSW e Playwright, copertura dei test, CHANGELOG e gestione dei rilasci.',
+            text: 'test con Vitest, MSW e Cypress, copertura dei test, CHANGELOG e gestione dei rilasci.',
           },
           {
             title: 'Leadership tecnica',
@@ -171,7 +175,7 @@ export const it: Content = {
           'Storybook 9',
           'Vitest',
           'MSW',
-          'Playwright',
+          'Cypress',
         ],
         highlights: ['Monorepo Nx con 16 domini', '7 lingue, arabo RTL compreso', 'Funzionalità AI in streaming'],
         sections: [
@@ -192,6 +196,10 @@ export const it: Content = {
               {
                 title: 'Data layer',
                 text: 'ho condotto il refactor multi-organizzazione e multi-workspace con TanStack Vue Query v5; lo stato server è in TanStack Query, quello client in Pinia.',
+              },
+              {
+                title: 'Prestazioni',
+                text: "JavaScript iniziale dell'app principale ridotto del 37% (gzip) e chunk principale del 28%, suddividendo il bundle Vite e spostando l'editor fuori dal primo caricamento.",
               },
               {
                 title: 'Tempo reale',
@@ -235,7 +243,7 @@ export const it: Content = {
             bullets: [
               {
                 title: 'Test',
-                text: 'Vitest, MSW e Playwright, copertura dei test, CHANGELOG e gestione dei rilasci.',
+                text: 'Vitest, MSW e Cypress, copertura dei test, CHANGELOG e gestione dei rilasci.',
               },
               {
                 title: 'Leadership',

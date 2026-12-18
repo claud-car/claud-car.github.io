@@ -52,8 +52,8 @@ export const en: Content = {
     paragraphs: [
       'Frontend developer focused on Vue 3 and TypeScript, passionate about building products that are fast, reliable and a pleasure to use.',
       "At Contents.com I'm the go-to frontend engineer for a B2B/enterprise SaaS platform that generates and orchestrates content with generative AI. I work across the whole frontend: architecture in an Nx monorepo with 16 domains, server state with TanStack Query and Pinia, real-time updates over WebSockets, rich editors built on Tiptap and CodeMirror, and AI features such as a streaming agent chat and a tool builder. I also drive our design system, turning Figma designs into reusable components documented in Storybook. The product ships in seven languages, including right-to-left Arabic.",
-      "I care about quality you can verify. I practise test-driven development with Vitest, MSW and Playwright, help define the team's coding standards, and take an active part in code review and mentoring.",
-      'Outside my day job I build full-stack products end to end with Nuxt, NestJS and PostgreSQL, from requirements and architecture to deployment.',
+      "I care about quality you can verify. I practise test-driven development with Vitest, MSW, Cypress and Playwright, help define the team's coding standards, and take an active part in code review and mentoring.",
+      'I also build full-stack products end to end with Nuxt, NestJS and PostgreSQL, from requirements and architecture to deployment.',
       "Lately I've been exploring AI-assisted development in depth, setting up workflows in which specialised agents help plan, build and review code without lowering the bar.",
       'Curiosity is what drives me: I like understanding how things work, learning continuously and sharing what I learn with the team.',
     ],
@@ -73,11 +73,15 @@ export const en: Content = {
         bullets: [
           {
             title: 'Platform rebuild',
-            text: 'from maintaining the Vue 2 version to the full rebuild, on the team from day one: new Nx monorepo, design system, multi-organisation architecture.',
+            text: 'after maintaining the Vue 2 version, part of the team dedicated to the full rebuild since it started: new Nx monorepo, design system, multi-organisation architecture.',
           },
           {
             title: 'Architecture & data layer',
             text: 'Nx monorepo with 16 domains and explicit dependency boundaries; led the multi-organisation, multi-workspace refactor using TanStack Vue Query v5.',
+          },
+          {
+            title: 'Performance',
+            text: "cut the main app's initial JavaScript by 37% (gzip) and the main chunk by 28% by splitting the Vite bundle and moving the editor out of first load.",
           },
           {
             title: 'AI & real-time features',
@@ -89,7 +93,7 @@ export const en: Content = {
           },
           {
             title: 'Quality',
-            text: 'testing with Vitest, MSW and Playwright, test coverage, CHANGELOG and release management.',
+            text: 'testing with Vitest, MSW and Cypress, test coverage, CHANGELOG and release management.',
           },
           {
             title: 'Technical leadership',
@@ -170,7 +174,7 @@ export const en: Content = {
           'Storybook 9',
           'Vitest',
           'MSW',
-          'Playwright',
+          'Cypress',
         ],
         highlights: [
           'Nx monorepo with 16 domains',
@@ -195,6 +199,10 @@ export const en: Content = {
               {
                 title: 'Data layer',
                 text: 'I led the multi-organisation, multi-workspace refactor using TanStack Vue Query v5; server state lives in TanStack Query, client state in Pinia.',
+              },
+              {
+                title: 'Performance',
+                text: "cut the main app's initial JavaScript by 37% (gzip) and the main chunk by 28% by splitting the Vite bundle and moving the editor out of first load.",
               },
               {
                 title: 'Real time',
@@ -238,7 +246,7 @@ export const en: Content = {
             bullets: [
               {
                 title: 'Testing',
-                text: 'Vitest, MSW and Playwright, test coverage, CHANGELOG and release management.',
+                text: 'Vitest, MSW and Cypress, test coverage, CHANGELOG and release management.',
               },
               {
                 title: 'Leadership',
