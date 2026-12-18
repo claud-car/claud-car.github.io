@@ -45,7 +45,7 @@ export const it: Content = {
     title: 'Senior Frontend Developer',
     tagline: 'Vue 3, Nuxt, TypeScript · SaaS di AI generativa · Full stack con NestJS e PostgreSQL',
     profile:
-      'Senior Frontend Developer specializzato in Vue 3 e TypeScript su piattaforme SaaS enterprise di AI generativa. In Contents sono il riferimento frontend del team; in parallelo ho creato da zero un gestionale full stack in Nuxt e NestJS, oggi in adozione presso Reconcilia ADR.',
+      'Senior Frontend Developer specializzato in Vue 3 e TypeScript su piattaforme SaaS enterprise di AI generativa. In Contents sono il riferimento frontend del team; ho anche creato da zero un gestionale full stack in Nuxt e NestJS, oggi in adozione presso Reconcilia ADR.',
     location: 'Milano',
   },
   about: {
@@ -74,7 +74,7 @@ export const it: Content = {
         bullets: [
           {
             title: 'Rinnovamento della piattaforma',
-            text: "dalla manutenzione della versione in Vue 2 al rinnovamento completo, nel team fin dall'inizio nel 2024: nuovo monorepo Nx, design system, architettura multi-organizzazione.",
+            text: "dalla manutenzione della versione in Vue 2 al rinnovamento completo, nel team fin dall'inizio: nuovo monorepo Nx, design system, architettura multi-organizzazione.",
           },
           {
             title: 'Architettura e data layer',
@@ -104,13 +104,12 @@ export const it: Content = {
         caseStudy: 'legaltech-case-management',
         period: '07/2026 – oggi',
         start: '2026-07',
-        note: 'part-time',
         description: 'Gestionale web e sito pubblico per un organismo di mediazione civile.',
         stack: ['Nuxt 4', 'Vue 3', 'TypeScript', 'NestJS', 'PostgreSQL', 'Nx'],
         bullets: [
           {
             title: 'Prodotto da zero',
-            text: 'analisi, sviluppo e deploy da solo, in parallelo a Contents: PEC, firma digitale dei verbali, incassi.',
+            text: 'analisi, sviluppo e deploy da solo: PEC, firma digitale dei verbali, incassi.',
           },
           {
             title: 'Frontend e architettura',
@@ -160,7 +159,7 @@ export const it: Content = {
         title: 'Il frontend di una piattaforma SaaS di AI generativa',
         summary:
           "Il rinnovamento del frontend di Contents, piattaforma SaaS B2B/Enterprise che genera e orchestra contenuti con l'AI generativa.",
-        period: '11/2022 – oggi · rinnovamento dal 2024',
+        period: '11/2022 – oggi',
         role: "Frontend Developer, nel team del rinnovamento fin dall'inizio",
         stack: [
           'Vue 3',
@@ -181,7 +180,7 @@ export const it: Content = {
             heading: 'Contesto',
             paragraphs: [
               'Contents è una piattaforma SaaS B2B/Enterprise di generazione e orchestrazione di contenuti con AI generativa, con clienti enterprise nei settori moda, retail, elettrodomestici e bancario.',
-              "Sono entrato a novembre 2022 e ho lavorato sulla versione in Vue 2 della piattaforma. Nel 2024 ho fatto parte fin dall'inizio del team che l'ha rinnovata: nuovo monorepo Nx, design system e architettura multi-organizzazione.",
+              "Ho lavorato sulla versione in Vue 2 della piattaforma e ho fatto parte fin dall'inizio del team che l'ha rinnovata: nuovo monorepo Nx, design system e architettura multi-organizzazione.",
             ],
           },
           {
@@ -252,7 +251,7 @@ export const it: Content = {
         title: 'Gestionale LegalTech per la mediazione civile',
         summary:
           "Un gestionale multi-tenant per Reconcilia ADR, organismo di mediazione civile, progettato e sviluppato dall'inizio alla fine come unico sviluppatore.",
-        period: '07/2026 – oggi · part-time',
+        period: '07/2026 – oggi',
         status: 'in fase di adozione; uso affiancato al software attuale previsto nel 2027',
         role: 'Unico sviluppatore: requisiti, architettura, sviluppo e deploy',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
@@ -265,7 +264,7 @@ export const it: Content = {
           {
             heading: 'Contesto',
             paragraphs: [
-              "Un gestionale web per Reconcilia ADR, organismo di mediazione civile, sviluppato in parallelo al lavoro in Contents e oggi in adozione presso l'organismo. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.",
+              "Un gestionale web per Reconcilia ADR, organismo di mediazione civile, oggi in adozione presso l'organismo. Analisi dei requisiti, architettura, sviluppo e deploy li ho curati da solo.",
             ],
           },
           {

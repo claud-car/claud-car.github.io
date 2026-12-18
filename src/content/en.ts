@@ -45,7 +45,7 @@ export const en: Content = {
     title: 'Senior Frontend Developer',
     tagline: 'Vue 3, Nuxt, TypeScript · Generative AI SaaS · Full stack with NestJS & PostgreSQL',
     profile:
-      'Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents; in parallel, I built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.',
+      'Senior Frontend Developer specialising in Vue 3 and TypeScript for enterprise generative AI SaaS platforms. The go-to frontend engineer on my team at Contents; I also built a full-stack management platform in Nuxt and NestJS from the ground up, now being adopted by Reconcilia ADR.',
     location: 'Milan, Italy',
   },
   about: {
@@ -74,7 +74,7 @@ export const en: Content = {
         bullets: [
           {
             title: 'Platform rebuild',
-            text: 'from maintaining the Vue 2 version to the full rebuild, on the team from day one in 2024: new Nx monorepo, design system, multi-organisation architecture.',
+            text: 'from maintaining the Vue 2 version to the full rebuild, on the team from day one: new Nx monorepo, design system, multi-organisation architecture.',
           },
           {
             title: 'Architecture & data layer',
@@ -104,13 +104,12 @@ export const en: Content = {
         caseStudy: 'legaltech-case-management',
         period: '07/2026 – Present',
         start: '2026-07',
-        note: 'part-time',
         description: 'Case management platform and public website for a civil mediation body.',
         stack: ['Nuxt 4', 'Vue 3', 'TypeScript', 'NestJS', 'PostgreSQL', 'Nx'],
         bullets: [
           {
             title: 'Built from scratch',
-            text: 'sole owner of analysis, development and deployment, alongside my role at Contents: certified email (PEC), digital signing of mediation minutes, payment tracking.',
+            text: 'sole owner of analysis, development and deployment: certified email (PEC), digital signing of mediation minutes, payment tracking.',
           },
           {
             title: 'Frontend & architecture',
@@ -159,7 +158,7 @@ export const en: Content = {
         title: 'Frontend of a generative AI SaaS platform',
         summary:
           'Rebuilding the frontend of Contents, a B2B/enterprise SaaS platform that generates and orchestrates content with generative AI.',
-        period: '11/2022 – Present · rebuild since 2024',
+        period: '11/2022 – Present',
         role: 'Frontend Developer, on the rebuild team from day one',
         stack: [
           'Vue 3',
@@ -184,7 +183,7 @@ export const en: Content = {
             heading: 'Context',
             paragraphs: [
               'Contents is a B2B/enterprise SaaS platform for generating and orchestrating content with generative AI, serving enterprise clients in fashion, retail, home appliances and banking.',
-              'I joined in November 2022 and worked on the Vue 2 version of the platform. In 2024 I was on the team that rebuilt it from day one: a new Nx monorepo, a design system and a multi-organisation architecture.',
+              'I worked on the Vue 2 version of the platform and was on the team that rebuilt it from day one: a new Nx monorepo, a design system and a multi-organisation architecture.',
             ],
           },
           {
@@ -255,7 +254,7 @@ export const en: Content = {
         title: 'LegalTech case management for civil mediation',
         summary:
           'A multi-tenant management platform for Reconcilia ADR, a civil mediation body, designed and built end to end as the sole developer.',
-        period: '07/2026 – Present · part-time',
+        period: '07/2026 – Present',
         status: 'being adopted; side-by-side use with the current software planned for 2027',
         role: 'Sole developer: requirements, architecture, development and deployment',
         stack: ['NestJS', 'PostgreSQL', 'Nuxt 4', 'Vue 3', 'TypeScript', 'Nx', 'Docker', 'GitHub Actions'],
@@ -264,7 +263,7 @@ export const en: Content = {
           {
             heading: 'Context',
             paragraphs: [
-              'A case management platform for Reconcilia ADR, a civil mediation body, built alongside my role at Contents and now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
+              'A case management platform for Reconcilia ADR, a civil mediation body, now being adopted by the organisation. I took care of requirements analysis, architecture, development and deployment on my own.',
             ],
           },
           {

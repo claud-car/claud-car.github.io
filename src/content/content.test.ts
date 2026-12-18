@@ -40,6 +40,10 @@ describe('content rules', () => {
     ]);
   });
 
+  it.each(all)('%s: no "in parallel with Contents" or part-time details', (_, json) => {
+    expect(json).not.toMatch(/in parallel|alongside my role|in parallelo|part-time/i);
+  });
+
   it.each(LOCALES)('%s: no experience is labelled "(freelance)"', (locale) => {
     getContent(locale).experience.items.forEach((item) => expect(item.company).not.toMatch(/freelance/i));
   });
